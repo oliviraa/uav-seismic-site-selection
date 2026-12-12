@@ -1,0 +1,13 @@
+External benchmark layout (not included):
+data/benchmark/images/train/
+data/benchmark/images/val/
+data/benchmark/images/test/
+data/benchmark/annotations/instances_train.json
+data/benchmark/annotations/instances_val.json
+data/benchmark/annotations/instances_test.json
+
+External cascade input (not included):
+data/cascade/images/
+data/cascade/candidates.csv
+data/cascade/instances.json
+weights/eca_geoseg.pth

@@ -1,0 +1,1448 @@
+{
+  "source_file": "全国土壤类型_合并去重.csv",
+  "source_sha256": "4ecc59ac328bc82ae4aad205e85afb4b2ef687811d870dbaf5fedf4af0921e44",
+  "entries": [
+    {
+      "source": "东三省栅格",
+      "raw_value": 1,
+      "raw_name": "暗黄棕壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 2,
+      "raw_name": "新积土",
+      "canonical_code": 1001,
+      "mapping_status": "verified_control"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 3,
+      "raw_name": "酸性紫色",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 4,
+      "raw_name": "中性紫色",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 5,
+      "raw_name": "赤红壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 6,
+      "raw_name": "石灰(岩)土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 7,
+      "raw_name": "黄红壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 8,
+      "raw_name": "淋溶黑钙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 9,
+      "raw_name": "草甸土",
+      "canonical_code": 1002,
+      "mapping_status": "verified_control"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 10,
+      "raw_name": "棕色针叶",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 11,
+      "raw_name": "泥炭沼泽",
+      "canonical_code": 1004,
+      "mapping_status": "verified_control"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 12,
+      "raw_name": "沼泽土",
+      "canonical_code": 1003,
+      "mapping_status": "verified_control"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 13,
+      "raw_name": "暗棕壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 14,
+      "raw_name": "白浆化暗",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 15,
+      "raw_name": "草甸暗棕",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 16,
+      "raw_name": "潜育草甸",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 17,
+      "raw_name": "草甸沼泽",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 18,
+      "raw_name": "江河内沙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 19,
+      "raw_name": "湖泊及水",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 20,
+      "raw_name": "灰化暗棕",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 21,
+      "raw_name": "暗棕壤性",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 22,
+      "raw_name": "潜育暗棕",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 23,
+      "raw_name": "冲积土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 24,
+      "raw_name": "白浆土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 25,
+      "raw_name": "草甸白浆",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 26,
+      "raw_name": "潜育白浆",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 27,
+      "raw_name": "白浆化草",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 28,
+      "raw_name": "黑土",
+      "canonical_code": 1006,
+      "mapping_status": "verified_control"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 29,
+      "raw_name": "草甸黑土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 30,
+      "raw_name": "暗火山灰",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 31,
+      "raw_name": "低位泥炭",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 32,
+      "raw_name": "基性岩火",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 33,
+      "raw_name": "火山灰土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 34,
+      "raw_name": "白浆化黑",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 35,
+      "raw_name": "中性石质",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 36,
+      "raw_name": "潜育水稻",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 37,
+      "raw_name": "水稻土",
+      "canonical_code": 1005,
+      "mapping_status": "verified_control"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 38,
+      "raw_name": "淹育水稻",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 39,
+      "raw_name": "草甸黑钙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 40,
+      "raw_name": "黑钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 41,
+      "raw_name": "表潜棕色",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 42,
+      "raw_name": "石灰性黑",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 43,
+      "raw_name": "淡黑钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 44,
+      "raw_name": "碱化草甸",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 45,
+      "raw_name": "石灰性草",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 46,
+      "raw_name": "草甸风沙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 47,
+      "raw_name": "江及河",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 48,
+      "raw_name": "盐化草甸",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 49,
+      "raw_name": "草甸碱土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 50,
+      "raw_name": "暗灰褐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 51,
+      "raw_name": "腐泥沼泽",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 52,
+      "raw_name": "沼泽盐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 53,
+      "raw_name": "草甸栗钙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 54,
+      "raw_name": "栗钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 55,
+      "raw_name": "城区",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 56,
+      "raw_name": "盐化沼泽",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 57,
+      "raw_name": "草甸盐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 58,
+      "raw_name": "暗栗钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 59,
+      "raw_name": "草原风沙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 60,
+      "raw_name": "棕黑毡土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 61,
+      "raw_name": "盐渍水稻",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 62,
+      "raw_name": "渗育水稻",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 63,
+      "raw_name": "盐化栗钙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 64,
+      "raw_name": "潮土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 65,
+      "raw_name": "盐化潮土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 66,
+      "raw_name": "潮棕壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 67,
+      "raw_name": "积钙红粘",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 68,
+      "raw_name": "棕壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 69,
+      "raw_name": "中性粗骨",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 70,
+      "raw_name": "灰化棕色",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 71,
+      "raw_name": "碱化潮土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 72,
+      "raw_name": "山地灌丛",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 73,
+      "raw_name": "石灰性褐",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 74,
+      "raw_name": "淋溶褐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 75,
+      "raw_name": "褐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 76,
+      "raw_name": "潮褐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 77,
+      "raw_name": "棕壤性土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 78,
+      "raw_name": "褐土性土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 79,
+      "raw_name": "淡栗褐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 80,
+      "raw_name": "红粘土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 81,
+      "raw_name": "钙质粗骨",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 82,
+      "raw_name": "滨海沼泽",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 83,
+      "raw_name": "滨海盐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 84,
+      "raw_name": "滨海潮滩",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 85,
+      "raw_name": "钙质石质",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 86,
+      "raw_name": "滨海风沙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 87,
+      "raw_name": "珊瑚礁、",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "东三省栅格",
+      "raw_value": 88,
+      "raw_name": "白浆化棕",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 3,
+      "raw_name": "黑毡土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 4,
+      "raw_name": "寒冻土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 5,
+      "raw_name": "草毡土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 7,
+      "raw_name": "薄黑毡土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 10,
+      "raw_name": "棕草毡土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 13,
+      "raw_name": "寒钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 15,
+      "raw_name": "棕冷钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 16,
+      "raw_name": "寒原盐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 19,
+      "raw_name": "岩石",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 20,
+      "raw_name": "冰川雪被",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 25,
+      "raw_name": "冷钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 28,
+      "raw_name": "薄草毡土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 29,
+      "raw_name": "湿草毡土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 30,
+      "raw_name": "淋溶灰褐",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 32,
+      "raw_name": "暗冷钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 36,
+      "raw_name": "灰褐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 37,
+      "raw_name": "淋溶棕冷",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 38,
+      "raw_name": "棕色石灰",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 40,
+      "raw_name": "黄壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 42,
+      "raw_name": "脱潮土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 45,
+      "raw_name": "燥褐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 48,
+      "raw_name": "黄棕壤性",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 49,
+      "raw_name": "黄褐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 51,
+      "raw_name": "黄色石灰",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 52,
+      "raw_name": "暗寒钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 54,
+      "raw_name": "黑色石灰",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 56,
+      "raw_name": "盐化冷钙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 58,
+      "raw_name": "黄棕壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 59,
+      "raw_name": "黄色赤红",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 60,
+      "raw_name": "红色石灰",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 61,
+      "raw_name": "山原红壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 65,
+      "raw_name": "潴育水稻",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 66,
+      "raw_name": "黄色砖红",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 67,
+      "raw_name": "黄壤性土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 68,
+      "raw_name": "红壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 72,
+      "raw_name": "灰潮土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 73,
+      "raw_name": "红壤性土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 74,
+      "raw_name": "棕红壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 75,
+      "raw_name": "褐红土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 76,
+      "raw_name": "石灰性紫",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 77,
+      "raw_name": "酸性粗骨",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 79,
+      "raw_name": "山地草甸",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 82,
+      "raw_name": "脱潜水稻",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 83,
+      "raw_name": "燥红土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 86,
+      "raw_name": "淋溶燥红",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 87,
+      "raw_name": "砖红壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 90,
+      "raw_name": "漂洗水稻",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 91,
+      "raw_name": "漂洗黄壤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 92,
+      "raw_name": "粘盘黄褐",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 93,
+      "raw_name": "复盐基红",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 97,
+      "raw_name": "酸性石质",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 98,
+      "raw_name": "湿潮土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 99,
+      "raw_name": "硅质岩粗",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 104,
+      "raw_name": "酸性硫酸",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 105,
+      "raw_name": "灌淤土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 108,
+      "raw_name": "荒漠风沙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 109,
+      "raw_name": "咸酸水稻",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 110,
+      "raw_name": "黑粘土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 114,
+      "raw_name": "淡冷钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 115,
+      "raw_name": "灰棕漠土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 116,
+      "raw_name": "石膏灰棕",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 117,
+      "raw_name": "石膏棕漠",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 118,
+      "raw_name": "残余盐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 120,
+      "raw_name": "寒漠土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 122,
+      "raw_name": "石膏盐盘",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 123,
+      "raw_name": "淡寒钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 125,
+      "raw_name": "淡栗钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 126,
+      "raw_name": "棕钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 127,
+      "raw_name": "湿黑毡土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 131,
+      "raw_name": "盐化棕钙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 136,
+      "raw_name": "寒原草甸",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 137,
+      "raw_name": "寒原碱化",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 138,
+      "raw_name": "淡棕钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 139,
+      "raw_name": "灰褐土性",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 141,
+      "raw_name": "灌耕灰棕",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 142,
+      "raw_name": "碱化盐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 143,
+      "raw_name": "灰钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 145,
+      "raw_name": "冷漠土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 146,
+      "raw_name": "淡灰钙土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 148,
+      "raw_name": "灌耕棕漠",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 149,
+      "raw_name": "盐化棕漠",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 150,
+      "raw_name": "龟裂土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 151,
+      "raw_name": "结壳盐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 152,
+      "raw_name": "棕漠土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 153,
+      "raw_name": "灌淤潮土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 154,
+      "raw_name": "林灌草甸",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 157,
+      "raw_name": "潮灌淤土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 158,
+      "raw_name": "龟裂碱土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 159,
+      "raw_name": "灌漠土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 160,
+      "raw_name": "灰灌漠土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 161,
+      "raw_name": "盐化灌漠",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 162,
+      "raw_name": "潮灌漠土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 163,
+      "raw_name": "灰漠土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 164,
+      "raw_name": "盐化灰漠",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 165,
+      "raw_name": "盐化灰钙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 166,
+      "raw_name": "草甸灰钙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 167,
+      "raw_name": "灌耕灰漠",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 169,
+      "raw_name": "暗灰色森",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 170,
+      "raw_name": "灰色森林",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 171,
+      "raw_name": "草甸棕钙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 173,
+      "raw_name": "碱化灰漠",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 174,
+      "raw_name": "荒漠碱土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 176,
+      "raw_name": "碱化棕钙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 178,
+      "raw_name": "黄绵土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 179,
+      "raw_name": "黑麻土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 187,
+      "raw_name": "栗褐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 188,
+      "raw_name": "石灰性砂",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 189,
+      "raw_name": "砂姜黑土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 190,
+      "raw_name": "山地草原",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 192,
+      "raw_name": "珊瑚砂土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 193,
+      "raw_name": "土娄土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 194,
+      "raw_name": "碱化砂姜",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 195,
+      "raw_name": "黄褐土性",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 196,
+      "raw_name": "潮栗褐土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 197,
+      "raw_name": "表锈灌淤",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 198,
+      "raw_name": "黑垆土",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 199,
+      "raw_name": "粘化黑垆",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    },
+    {
+      "source": "全国除东三省栅格",
+      "raw_value": 203,
+      "raw_name": "碱化黑钙",
+      "canonical_code": null,
+      "mapping_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "version": "table1_v1",
+  "rule_version": "strict_majority_v1",
+  "coding": "internal_simulation_ids_not_official_CSTDD_codes",
+  "nodata": 255,
+  "unknown_code": -1,
+  "source_document": "英文版_第16版_基于低空无人机遥感的震源投放区域多源级联决策筛选框架.docx",
+  "source_document_sha256": "e19df687fb1e6d7fc8aa44e81510ea55cdbad2514117bbef3e6a5afb7a09b5c9",
+  "classes": [
+    {
+      "code": 101,
+      "name": "Steppe Aeolian Sandy Soil",
+      "engineering_group": "sandy",
+      "engineering_group_name": "Dense dry sandy soils",
+      "whitelisted": true,
+      "table1_order": 1
+    },
+    {
+      "code": 201,
+      "name": "Yellow-Cinnamon Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 2
+    },
+    {
+      "code": 202,
+      "name": "Brown Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 3
+    },
+    {
+      "code": 203,
+      "name": "Brown Earthy Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 4
+    },
+    {
+      "code": 204,
+      "name": "Cinnamon Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 5
+    },
+    {
+      "code": 205,
+      "name": "Calcaric Cinnamon Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 6
+    },
+    {
+      "code": 206,
+      "name": "Lixisolic Cinnamon Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 7
+    },
+    {
+      "code": 207,
+      "name": "Lixisolic Chernozem",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 8
+    },
+    {
+      "code": 208,
+      "name": "Black Loessial Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 9
+    },
+    {
+      "code": 209,
+      "name": "Argillic Black Loessial Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 10
+    },
+    {
+      "code": 210,
+      "name": "Irrigation-cultivated Brown Desert Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 11
+    },
+    {
+      "code": 211,
+      "name": "Red Clay Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 12
+    },
+    {
+      "code": 212,
+      "name": "Calcic Red Clay Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 13
+    },
+    {
+      "code": 213,
+      "name": "Base-rich Red Clay Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 14
+    },
+    {
+      "code": 214,
+      "name": "Black Clay Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 15
+    },
+    {
+      "code": 215,
+      "name": "Silt-irrigated Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 16
+    },
+    {
+      "code": 216,
+      "name": "Latosol",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 17
+    },
+    {
+      "code": 217,
+      "name": "Yellow Latosol",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 18
+    },
+    {
+      "code": 218,
+      "name": "Lateritic Red Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 19
+    },
+    {
+      "code": 219,
+      "name": "Yellow Lateritic Red Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 20
+    },
+    {
+      "code": 220,
+      "name": "Lateritic Red Earthy Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 21
+    },
+    {
+      "code": 221,
+      "name": "Red Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 22
+    },
+    {
+      "code": 222,
+      "name": "Yellow-Red Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 23
+    },
+    {
+      "code": 223,
+      "name": "Brown-Red Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 24
+    },
+    {
+      "code": 224,
+      "name": "Plateau Red Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 25
+    },
+    {
+      "code": 225,
+      "name": "Red Earthy Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 26
+    },
+    {
+      "code": 226,
+      "name": "Yellow Soil",
+      "engineering_group": "clayey",
+      "engineering_group_name": "Hard clayey soils",
+      "whitelisted": true,
+      "table1_order": 27
+    },
+    {
+      "code": 301,
+      "name": "Lithosol",
+      "engineering_group": "gravelly",
+      "engineering_group_name": "Cemented gravelly soils",
+      "whitelisted": true,
+      "table1_order": 28
+    },
+    {
+      "code": 302,
+      "name": "Acidic Lithosol",
+      "engineering_group": "gravelly",
+      "engineering_group_name": "Cemented gravelly soils",
+      "whitelisted": true,
+      "table1_order": 29
+    },
+    {
+      "code": 303,
+      "name": "Neutral Lithosol",
+      "engineering_group": "gravelly",
+      "engineering_group_name": "Cemented gravelly soils",
+      "whitelisted": true,
+      "table1_order": 30
+    },
+    {
+      "code": 304,
+      "name": "Calcaric Lithosol",
+      "engineering_group": "gravelly",
+      "engineering_group_name": "Cemented gravelly soils",
+      "whitelisted": true,
+      "table1_order": 31
+    },
+    {
+      "code": 305,
+      "name": "Skeletal Soil",
+      "engineering_group": "gravelly",
+      "engineering_group_name": "Cemented gravelly soils",
+      "whitelisted": true,
+      "table1_order": 32
+    },
+    {
+      "code": 306,
+      "name": "Acidic Skeletal Soil",
+      "engineering_group": "gravelly",
+      "engineering_group_name": "Cemented gravelly soils",
+      "whitelisted": true,
+      "table1_order": 33
+    },
+    {
+      "code": 307,
+      "name": "Neutral Skeletal Soil",
+      "engineering_group": "gravelly",
+      "engineering_group_name": "Cemented gravelly soils",
+      "whitelisted": true,
+      "table1_order": 34
+    },
+    {
+      "code": 308,
+      "name": "Calcaric Skeletal Soil",
+      "engineering_group": "gravelly",
+      "engineering_group_name": "Cemented gravelly soils",
+      "whitelisted": true,
+      "table1_order": 35
+    },
+    {
+      "code": 309,
+      "name": "Siliceous Rock Skeletal Soil",
+      "engineering_group": "gravelly",
+      "engineering_group_name": "Cemented gravelly soils",
+      "whitelisted": true,
+      "table1_order": 36
+    },
+    {
+      "code": 1001,
+      "name": "新积土",
+      "engineering_group": "control",
+      "engineering_group_name": "Non-whitelist controls",
+      "whitelisted": false,
+      "table1_order": null
+    },
+    {
+      "code": 1002,
+      "name": "草甸土",
+      "engineering_group": "control",
+      "engineering_group_name": "Non-whitelist controls",
+      "whitelisted": false,
+      "table1_order": null
+    },
+    {
+      "code": 1003,
+      "name": "沼泽土",
+      "engineering_group": "control",
+      "engineering_group_name": "Non-whitelist controls",
+      "whitelisted": false,
+      "table1_order": null
+    },
+    {
+      "code": 1004,
+      "name": "泥炭沼泽",
+      "engineering_group": "control",
+      "engineering_group_name": "Non-whitelist controls",
+      "whitelisted": false,
+      "table1_order": null
+    },
+    {
+      "code": 1005,
+      "name": "水稻土",
+      "engineering_group": "control",
+      "engineering_group_name": "Non-whitelist controls",
+      "whitelisted": false,
+      "table1_order": null
+    },
+    {
+      "code": 1006,
+      "name": "黑土",
+      "engineering_group": "control",
+      "engineering_group_name": "Non-whitelist controls",
+      "whitelisted": false,
+      "table1_order": null
+    }
+  ]
+}
