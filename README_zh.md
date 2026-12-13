@@ -2,7 +2,6 @@
 
 本目录可作为 GitHub 仓库根目录。保留分割训练、推理、级联筛选、独立参考标签生成、实例评价和对比模型配置。
 
-最终模型只使用 DR-HGBlock 和 EOSD-Module，编码器保留基线结构。三个配置依次为 `baseline`、`dr_hgblock`、`eca_geoseg`，均不使用 DFM-Block。
 
 ## 安装
 
