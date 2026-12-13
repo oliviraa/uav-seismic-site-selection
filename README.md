@@ -2,8 +2,6 @@
 
 Code for  slope–soil–vegetation cascade screening and UAV image segmentation of candidate seismic source deployment areas.
 
-The final model uses **DR-HGBlock and EOSD-Module**, with the baseline Transformer encoder. DFM-Block is not used by any of the three supplied model configurations.
-
 This repository contains source code, configuration files, soil-class lookup rules, and tests. Images, manual annotations, candidate records, raster datasets, checkpoints, prediction files, and experiment outputs are not included. See [中文说明](README_zh.md) for Chinese instructions.
 
 ## Contents
