@@ -1,6 +1,6 @@
 # ECA GeoSeg Cascade
 
-Code for UAV image segmentation and slope–soil–vegetation cascade screening of candidate seismic source deployment areas.
+Code for  slope–soil–vegetation cascade screening and UAV image segmentation of candidate seismic source deployment areas.
 
 The final model uses **DR-HGBlock and EOSD-Module**, with the baseline Transformer encoder. DFM-Block is not used by any of the three supplied model configurations.
 
